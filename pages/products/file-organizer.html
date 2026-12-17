@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Safe, reversible Python CLI folder organizer by Solluce.">
+        <link rel="stylesheet" href="../../assets/css/style.css">
+        <title>File Organizer - Solluce</title>
+    </head>
+    <body>
+
+        <a href="#main-content" class="visually-hidden skip-link">
+            Skip to main content
+        </a>
+
+        <!-- Header -->
+        <header>
+            <div class="container">
+                <nav aria-label="Main navigation">
+                    <a href="../../index.html" aria-label="Solluce Home">Solluce</a>
+                    <ul>
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../products.html" aria-current="page">Products</a></li>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main-content">
+
+            <section class="hero">
+                <div class="container">
+                    <span class="card-badge card-badge--active" aria-label="Product status">In Development · v1 CLI</span>
+                    <h1>File Organizer</h1>
+                    <p class="hero-description">A lightweight Python command-line utility for sorting messy folders safely—without overwriting files and with full undo support.</p>
+                    <div class="hero-actions">
+                        <a class="button-primary" href="../products.html">Back to Products</a>
+                        <a class="button-secondary" href="https://github.com/Moein-azari/Solluce-web" target="_blank" rel="noopener noreferrer">Follow on GitHub</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="product-overview">
+                <div class="container">
+                    <h2>v1 CLI Scope</h2>
+                    <div class="card-grid">
+                        <article class="card">
+                            <div class="card-header">
+                                <h3>Planned Core Features</h3>
+                            </div>
+                            <div class="card-body">
+                                <ul class="detail-list">
+                                    <li>Rule-based sorting using an external <code>rules.json</code> config</li>
+                                    <li><code>--dry-run</code> mode to preview every move before touching files</li>
+                                    <li>Duplicate-safe renaming instead of overwriting existing files</li>
+                                    <li>Move manifest logging with <code>--undo</code> rollback support</li>
+                                    <li>Clean error handling for missing paths and locked files</li>
+                                </ul>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="card-header">
+                                <h3>Tech Stack</h3>
+                            </div>
+                            <div class="card-body">
+                                <p>Built with Python 3 standard library modules (<code>pathlib</code>, <code>shutil</code>, <code>json</code>, <code>argparse</code>, <code>datetime</code>) for zero extra dependencies.</p>
+                            </div>
+                            <div class="card-footer">
+                                <p class="text-muted">First release in progress.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="container footer-grid">
+
+                <div class="footer-brand">
+                    <a href="../../index.html" class="footer-logo">Solluce</a>
+                    <p>Practical software tools powered by automation and artificial intelligence.</p>
+                </div>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <ul>
+                        <li><a href="../../index.html">Home</a></li>
+                        <li><a href="../products.html">Products</a></li>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../about.html">About</a></li>
+                        <li><a href="../contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-social">
+                    <a href="https://github.com/Moein-azari/Solluce-web" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <div class="container">
+                    <p>&copy; 2026 Solluce. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+    </body>
+</html>

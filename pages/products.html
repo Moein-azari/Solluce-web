@@ -9,7 +9,7 @@
     </head>
     <body>
 
-        <a href="#main-content" class="visually-hidden">
+        <a href="#main-content" class="visually-hidden skip-link">
             Skip to main content
         </a>
 
@@ -36,61 +36,82 @@
                 <div class="container">
                     <h1>Products</h1>
                     <p>Discover practical software solutions built to simplify everyday work.</p>
-                    <p>Every Solluce product is designed with one goal: turning complex tasks into simple solutions.</p>
+                    <p>Every Solluce product is designed with one goal: turning complex tasks into simple, dependable tools.</p>
                 </div>
             </section>
 
-            <!-- Featured Products -->
+            <!-- Active Development -->
             <section class="products">
                 <div class="container">
-                    <h2>Featured Products</h2>
+                    <h2>In Active Development</h2>
                     <div class="card-grid">
                         <article class="card">
                             <div class="card-header">
-                                <span class="card-badge" aria-label="Product status">Beta</span>
-                                <h3>Solluce Docs</h3>
+                                <span class="card-badge card-badge--active" aria-label="Product status">In Development</span>
+                                <h3>File Organizer</h3>
                             </div>
                             <div class="card-body">
-                                <p>Edit, convert and organize documents with a clean and simple interface.</p>
+                                <p>Safe, rule-based Python CLI tool that sorts cluttered folders with dry-run previews, duplicate-safe renaming, and undo logs.</p>
                             </div>
                             <div class="card-footer">
-                                <a class="button-primary" href="products/docs.html">Learn More</a>
+                                <a class="button-primary" href="products/file-organizer.html">Learn More</a>
                             </div>
                         </article>
                     </div>
                 </div>
             </section>
 
-            <!-- Coming Soon -->
+            <!-- Planned -->
             <section class="coming-soon">
                 <div class="container">
-                    <h2>Coming Soon</h2>
+                    <h2>Planned</h2>
                     <div class="card-grid">
                         <article class="card">
                             <div class="card-header">
-                                <span class="card-badge" aria-label="Product status">Coming Soon</span>
+                                <span class="card-badge card-badge--planned" aria-label="Product status">Planned</span>
+                                <h3>Solluce Docs</h3>
+                            </div>
+                            <div class="card-body">
+                                <p>Focused tools to edit, convert and organize PDF documents with a clean and simple interface.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a class="text-link" href="products/docs.html">View Status</a>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <div class="card-header">
+                                <span class="card-badge card-badge--planned" aria-label="Product status">Planned</span>
                                 <h3>Solluce AI</h3>
                             </div>
                             <div class="card-body">
-                                <p>Intelligent tools for solving complex problems.</p>
+                                <p>Intelligent tools for solving practical, repetitive problems.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a class="text-link" href="products/ai.html">View Status</a>
                             </div>
                         </article>
                         <article class="card">
                             <div class="card-header">
-                                <span class="card-badge" aria-label="Product status">Coming Soon</span>
+                                <span class="card-badge card-badge--planned" aria-label="Product status">Planned</span>
                                 <h3>Solluce Images</h3>
                             </div>
                             <div class="card-body">
-                                <p>Edit, enhance and transform images with ease.</p>
+                                <p>Lightweight tools to edit, enhance and convert images with ease.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a class="text-link" href="products/image-studio.html">View Status</a>
                             </div>
                         </article>
                         <article class="card">
                             <div class="card-header">
-                                <span class="card-badge" aria-label="Product status">Coming Soon</span>
+                                <span class="card-badge card-badge--planned" aria-label="Product status">Planned</span>
                                 <h3>Solluce Dev</h3>
                             </div>
                             <div class="card-body">
-                                <p>Developer tools built for speed and productivity.</p>
+                                <p>Developer utilities built for speed and everyday productivity.</p>
+                            </div>
+                            <div class="card-footer">
+                                <a class="text-link" href="products/dev-tools.html">View Status</a>
                             </div>
                         </article>
                     </div>
@@ -101,8 +122,10 @@
             <section class="cta">
                 <div class="container">
                     <h2>Explore what's next.</h2>
-                    <p>More solutions are on the way.</p>
-                    <a class="button-primary" href="contact.html">Contact Us</a>
+                    <p>One tool at a time—follow progress on GitHub or share an idea.</p>
+                    <p style="margin-top: var(--space-md);">
+                        <a class="button-primary" href="contact.html">Contact Us</a>
+                    </p>
                 </div>
             </section>
 
